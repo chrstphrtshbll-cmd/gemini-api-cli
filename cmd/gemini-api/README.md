@@ -1,3 +1,7 @@
+---
+type: Checklist
+---
+
 # Cloud & MicroVM Sandbox Providers
 
 Each subfolder shows how to spin up an isolated microVM or container with a
@@ -56,3 +60,6 @@ Provider                        | CLI                           | Guide
 **Fly.io (Sprites & Machines)** | `sprite` / `fly` (`flyctl`)   | [`fly-machines/README.md`](./fly-machines/README.md)
 **Google Cloud Run**            | `gcloud`                      | [`cloud-run/README.md`](./cloud-run/README.md)
 **Cloudflare Sandbox**          | `npx wrangler`                | [`cloudflare/README.md`](./cloudflare/README.md)
+- [x] 
+- [x] 
+- [x] 
